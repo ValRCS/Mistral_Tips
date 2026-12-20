@@ -1,0 +1,61 @@
+{
+  "version": "0.1",
+  "workstreams": [
+    {
+      "id": "M01",
+      "name": "Company and ecosystem"
+    },
+    {
+      "id": "M02",
+      "name": "Historical models"
+    },
+    {
+      "id": "M03",
+      "name": "Current models"
+    },
+    {
+      "id": "M04",
+      "name": "Local inference"
+    },
+    {
+      "id": "M05",
+      "name": "Cloud inference"
+    },
+    {
+      "id": "M06",
+      "name": "Le Chat"
+    },
+    {
+      "id": "M07",
+      "name": "Coding"
+    },
+    {
+      "id": "M08",
+      "name": "Academic research"
+    },
+    {
+      "id": "M09",
+      "name": "Library workflows"
+    },
+    {
+      "id": "M10",
+      "name": "Speech processing"
+    },
+    {
+      "id": "M11",
+      "name": "Benchmarking"
+    },
+    {
+      "id": "M12",
+      "name": "Integration"
+    },
+    {
+      "id": "M13",
+      "name": "Data sovereignty"
+    },
+    {
+      "id": "M14",
+      "name": "Economics"
+    }
+  ]
+}

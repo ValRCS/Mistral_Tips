@@ -1,0 +1,66 @@
+{
+  "version": "0.1",
+  "entities": [
+    "Provider",
+    "ModelFamily",
+    "Model",
+    "Endpoint",
+    "Workflow",
+    "Benchmark",
+    "Dataset",
+    "Run",
+    "Observation"
+  ],
+  "relationships": [
+    {
+      "subject": "Provider",
+      "predicate": "releases",
+      "object": "ModelFamily"
+    },
+    {
+      "subject": "Model",
+      "predicate": "belongsTo",
+      "object": "ModelFamily"
+    },
+    {
+      "subject": "Model",
+      "predicate": "mayDeriveFrom",
+      "object": "Model"
+    },
+    {
+      "subject": "Endpoint",
+      "predicate": "serves",
+      "object": "Model"
+    },
+    {
+      "subject": "Endpoint",
+      "predicate": "operatedBy",
+      "object": "Provider"
+    },
+    {
+      "subject": "Benchmark",
+      "predicate": "evaluates",
+      "object": "Workflow"
+    },
+    {
+      "subject": "Benchmark",
+      "predicate": "uses",
+      "object": "Dataset"
+    },
+    {
+      "subject": "Run",
+      "predicate": "executes",
+      "object": "Benchmark"
+    },
+    {
+      "subject": "Run",
+      "predicate": "targets",
+      "object": "Endpoint"
+    },
+    {
+      "subject": "Observation",
+      "predicate": "describes",
+      "object": "Model"
+    }
+  ]
+}
